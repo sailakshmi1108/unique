@@ -1,0 +1,39 @@
+<html>
+<head>
+<style>
+
+* {
+  box-sizing: border-box;
+}
+
+.leftColumn {
+  width: 55%;
+  background: #d8f3dc;
+  float: left;
+  padding: 20px;
+}
+
+.rightColumn {
+  width: 45%;
+  background: #ffe5ec;
+  float: left;  /* Change to left so they sit side-by-side */
+  padding: 20px;
+}
+</style>
+</head>
+<body>
+
+<div class="leftColumn">Main Content</div>
+<div class="rightColumn">Sidebar</div>
+
+</body>
+</html>
+
+<!-- 
+Without border-box:
+
+width + padding = too big ➝ layout breaks
+
+With border-box:
+
+width always stays exact ➝ layout becomes perfect -->

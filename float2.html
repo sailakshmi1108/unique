@@ -1,0 +1,69 @@
+<!-- <html>
+    <head>
+
+<style>
+.container {
+  border: 3px solid blue;
+}
+
+.box {
+  float: left;
+  width: 100px;
+  height: 100px;
+  background: orange;
+  margin: 10px;
+}
+</style>
+</head>
+<body>
+<div class="container">
+  <div class="box"></div>
+  <div class="box"></div>
+  <div class="box"></div>
+</div>
+</body>
+</html>
+
+
+You will see:
+
+The container's border collapses
+
+It becomes invisible because floats escape the normal flow
+
+
+to fix that use-Clearfix-It forces the parent to expand to the height of its floated children. -->
+
+
+
+<html>
+    <head>
+
+<style>
+    .clearfix::after {
+  content: "";
+  display: block;
+  clear: both;
+}
+
+.container {
+  border: 3px solid blue;
+}
+
+.box {
+  float: left;
+  width: 100px;
+  height: 100px;
+  background: orange;
+  margin: 10px;
+}
+</style>
+</head>
+<body>
+<div class="container clearfix">
+  <div class="box"></div>
+  <div class="box"></div>
+  <div class="box"></div>
+</div>
+</body>
+</html>

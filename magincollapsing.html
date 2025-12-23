@@ -1,0 +1,21 @@
+<style>
+.boxA {
+  background: pink;
+  margin-bottom: 1220px;
+}
+
+.boxB {
+  background: yellow;
+  margin-top: 30px;
+}
+</style>
+
+<div class="boxA">A</div>
+<div class="boxB">B</div>
+
+<!-- When two vertical margins touch, the bigger margin wins,
+not both added.
+Margin between A & B = 40px (NOT 40 + 30 = 70)
+
+Explain:
+CSS prevents double spacing; so it keeps only the larger one. -->
